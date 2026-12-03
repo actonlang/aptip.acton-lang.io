@@ -1,0 +1,26 @@
+Format: 1.8
+Date: Mon, 13 Sep 2021 22:06:08 +0200
+Source: acton
+Binary: acton
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 0.31.0.20261203.0.34
+Distribution: tip
+Urgency: medium
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Changed-By: Kristian Larsson <kristian@spritelink.net>
+Description:
+ acton      - Acton Programming Language
+Changes:
+ acton (0.31.0.20261203.0.34) tip; urgency=medium
+ .
+   * See CHANGELOG.md
+Checksums-Sha1:
+ 5d2025b6961a7f5247dcc9a701eb76c0c226ae40 7558 acton_0.31.0.20261203.0.34_amd64.buildinfo
+ 522fe0e5e4eab099cfc39cbc55e530573d1d6111 89796004 acton_0.31.0.20261203.0.34_amd64.deb
+Checksums-Sha256:
+ 9e897607e80aa39f9ebdb56d8c61f367275c9979520cf9c493e4a5efd17c8883 7558 acton_0.31.0.20261203.0.34_amd64.buildinfo
+ 5e1cbddbea91fff6dcab046a7056b60982668adb78c5336cd8df7f24d91643bb 89796004 acton_0.31.0.20261203.0.34_amd64.deb
+Files:
+ 0c9c6d90488dfbb4db30a6e0ec0b96ff 7558 devel optional acton_0.31.0.20261203.0.34_amd64.buildinfo
+ 5d834f564901959aaabaaff28a3e1e9e 89796004 devel optional acton_0.31.0.20261203.0.34_amd64.deb
