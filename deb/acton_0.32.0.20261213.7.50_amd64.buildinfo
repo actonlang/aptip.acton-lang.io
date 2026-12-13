@@ -4,14 +4,14 @@ Binary: acton
 Architecture: amd64
 Version: 0.32.0.20261213.7.50
 Checksums-Md5:
- cfc2c4ed4d16c464cab3d1174e6737cf 89891036 acton_0.32.0.20261213.7.50_amd64.deb
+ 394566461fa6d2305be3f064ea003b51 89901780 acton_0.32.0.20261213.7.50_amd64.deb
 Checksums-Sha1:
- 9732aa9623e816eb9a68f8a4ec3720247ffd1de4 89891036 acton_0.32.0.20261213.7.50_amd64.deb
+ 90c835fb6700b6f27b1fb96c1732fbede20e9f84 89901780 acton_0.32.0.20261213.7.50_amd64.deb
 Checksums-Sha256:
- f9936235ca16ae51768bf18273debe95d9aa57060753729d0d5411f1ea45a686 89891036 acton_0.32.0.20261213.7.50_amd64.deb
+ 0fcdae288835b1acf19ad0ae5414959512f08f7fd54a91a0336f6e858afb2930 89901780 acton_0.32.0.20261213.7.50_amd64.deb
 Build-Origin: Ubuntu
 Build-Architecture: amd64
-Build-Date: Sun, 13 Dec 2026 07:59:21 +0000
+Build-Date: Sun, 13 Dec 2026 07:57:25 +0000
 Build-Tainted-By:
  merged-usr-via-aliased-dirs
  usr-local-has-includes
