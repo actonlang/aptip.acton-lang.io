@@ -1,0 +1,53 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Acton
+Label: Acton
+Suite: unstable
+Codename: tip
+Date: Thu, 17 Dec 2026 13:00:22 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Acton apt tip repository
+MD5Sum:
+ f0c239ef39feb1902a199c9d7637f219 35110 main/binary-amd64/Packages
+ 1c750ca58d6b2f581fc6994964e3d520 10240 main/binary-amd64/Packages.gz
+ 3215f5fc7e4ff14eb7e19da61f3cb9ed 119 main/binary-amd64/Release
+ 73f8abeeeae29af7cd1888c461c0c1be 35110 main/binary-arm64/Packages
+ aa264c5b05ecb86a7cea0c49835d57da 10240 main/binary-arm64/Packages.gz
+ 08f6cfaf4a1c466688585c58afb450f8 119 main/binary-arm64/Release
+SHA1:
+ a67d40c5fbb3a07bbfe563769b043b198f590478 35110 main/binary-amd64/Packages
+ c74a1d576e600353fd96ced3b5fed96cdeb46144 10240 main/binary-amd64/Packages.gz
+ a1b8de048fba62b519525132f390cc544a939139 119 main/binary-amd64/Release
+ 5df2dc1c7005687ac4417b272c263ac12bd68ab4 35110 main/binary-arm64/Packages
+ 14cbbdd85dbd95988e44a6ac9f14b96342998b16 10240 main/binary-arm64/Packages.gz
+ 22f7fab1e8a12eea43702e056a1d4f83a7de32c8 119 main/binary-arm64/Release
+SHA256:
+ 373f75db080e0a2d27decf3d1809a82c9818451c1be8fae0f2dc437202653656 35110 main/binary-amd64/Packages
+ 48caa6d0471b620cf75acc99c1e9b24d96dbe828e5044892641c04551244d29e 10240 main/binary-amd64/Packages.gz
+ da9844e9de18078cac94be7232b5a69b9ac8931629e7863a34c69f78c68e78e3 119 main/binary-amd64/Release
+ 79f9916e1ac3062da40e6f1a79aa89569da82816e320507a3ab440a073b9bfba 35110 main/binary-arm64/Packages
+ 2dbcd60965b012e1d711c36909745c880cfb9be6b315da938ff7bb768f3da134 10240 main/binary-arm64/Packages.gz
+ 28c212e6b9ff9bac8c82ab2be7dd5031658193f859d54c83b69760073b5ea898 119 main/binary-arm64/Release
+SHA512:
+ 6d86f3be0184c3a58434defac4c276930580f243434278bcbff2cde868de0a2960bffd4d3f3e377754158d07946da50a226729dd2e625638ac23e45074377473 35110 main/binary-amd64/Packages
+ 53ed0bf43a6a1b131ef6f1ff2bf93f6a30908e104450eec7ccfe16b6a866a6c59ef79f684363430eda1f53566d13dc2dce296f9659388c7ae278c638e1601193 10240 main/binary-amd64/Packages.gz
+ e4421238937473b34ccb62096a8967ea60cde17a69ffbde4431180c164620efd6a8f49c40be7258c4c8846bd49f71719e2373fdab5367c050f73500accc33d4d 119 main/binary-amd64/Release
+ cb644d2831f3f581ea50aec74582b4945c236f566f5f5a90a811ef870d6d162cd2147f26b0cf88d34caf4ac9d229a2bc458e55ea2ad91175bd0574b24721c516 35110 main/binary-arm64/Packages
+ 69db062f52b7b02ad912faa07b7b2252aca01bca1377489be391fd756fea8f8e4b6a77759acab72a1040c43eb7e03011fec0f5f01b3b5a4c1ea89916b140f7d3 10240 main/binary-arm64/Packages.gz
+ 29e030c16dcd033d7fd8f60d30eed2476a076622ae83ea1c952125b0f00b0cf72168ceeb918f0dab86c52b4115f143cb3c6b8401455962bfa1752209ddf0e587 119 main/binary-arm64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEEBbqisxkyppKzt3P4tCu7fdZYLIcFAmsj3OYACgkQtCu7fdZY
+LIcPcAwAiRqivGlUEhvlD2xrMpp4oecfSfft1x1aSxcb3dpWcu+Hmb9bbi++B5So
+WC1g8KD5+57iNGH9irY/mQyKJiTafA3AMvKXSTghcuETYx/ZFntnrE4+4LoIyqTj
+W4BU/twBEcnoQu6GkJBRdY6l8Yv9OD8Es2B+GATU3oOOLsq4dHRxstoy9/HYmwEC
+Av/u97ejz1kZodKHxUJsgXmpKAOnLvU142Ff95rM9Qh5aSAD71CDFUH8ss6N89Fd
+WDfqoY3naHrufuuMolrBdEJ0Z1g1AIRrMIWPDLccY2CxiNTxVQRUE04wzLPURgTe
+hJQvpi59jUVWxue+z/mZGqBmHgLI3YZdVZ3WmdY3ZsjbQHsjc6sHt451xIgXM5c0
+hgNbgnJfrP96Xnu/dS0QdJJ0qL7CSpAT9TknkNtXycSevjTGKLSgPC/v0l/7PUNy
+yUCcBIdWIIH7AjgTCMWEZ6iIYlVD4eOHGBNuM9ej9xN8QexPU7+NjVLhXBncu60o
+UEuOhsV8
+=cioV
+-----END PGP SIGNATURE-----
