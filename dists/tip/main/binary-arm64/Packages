@@ -1,0 +1,900 @@
+Package: acton
+Version: 0.33.0.20261226.8.4
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 598709
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.33.0.20261226.8.4_arm64.deb
+Size: 87232836
+SHA512: b35417c3ad69d415cef3e73ffdea41974cfc6697e14f588b4b4c42a1f6dbeb8db87c2ba8059b7fe243a693f5f94a43e7c17bd420863dfb03bec7a1f6f67adea2
+SHA256: 7579ef9b0e2310349f01607fa6a9fce57ec4edb6db66793eb6aa2bd4e35a36bc
+SHA1: a38a32334f925d6eaae418c4e0b2a54ff0284b3b
+MD5sum: 7b7553623524c6f7727c8ba48d60054c
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.33.0.20261224.23.25
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 598675
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.33.0.20261224.23.25_arm64.deb
+Size: 87225756
+SHA512: 0ff03b4e2a8c84813a753ac48c665505774404aa53b4d5aab5a2ef68f282de4cbac26b7ee8f50e68fd499ca3c6477312da0568891ad96a1389e1e9952e0f4c7d
+SHA256: 7b160b1bd9adc714dbe02956cde9daafae7b4e9efddfcdb4ba5d6d670ce88786
+SHA1: 6ee7c91c3379f86c116946df7b65e228d99cfc32
+MD5sum: 3af829d37ec1ef0b9091da838cd44082
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261223.7.30
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 598535
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261223.7.30_arm64.deb
+Size: 87187640
+SHA512: ff507fa6dc5390460cdefb1d5a78140a3e1a4e54b974e898b9f4e2211be23d4d8605e8e46582750bb5076a60edcfc65a4cbff921591db0358d20aac04632975d
+SHA256: 39209d01eabc8bfc5fbe3d30cb6f0047713a45907d80b9d8c58522ee445d6c30
+SHA1: c80b58453803de749698b11377b9f4dd03f22a0b
+MD5sum: 27b99cc2b53215470729dd2f31432562
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261221.23.51
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 598470
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261221.23.51_arm64.deb
+Size: 87195164
+SHA512: f192d22968e1aa7f59f0e4353420d9a19956a8be7700afd84c1e3524b8f3e0ef317e6218206c25b24d4207d9b81b5f7aa1011336e10402327bad7dbde853ddca
+SHA256: 0a4cecd96c2f7864ab164617cf29c72805cd6d73fb938606b907eb57ee31adda
+SHA1: d079d20ecf05cdbc8ad21b6b0034c826aadb348c
+MD5sum: 1a1aac337c9ea1c5f330fd97c08b1e0b
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261221.23.34
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 597282
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261221.23.34_arm64.deb
+Size: 86954528
+SHA512: 66902edc14de196aafb3d42e3b02d270cba9145bf49313d3d4d84c21fddfc58618ac2173077e224f651cc92ce45c03e0217f51c85bba8672def496466609b62d
+SHA256: 10d779dffb8103c8d5c9179a135a094a476253876b145f450e926a79c61da83a
+SHA1: d93717d92df00d84d5bac61166ffa075d5ff6ac5
+MD5sum: 20a2490b569761b4c42c5ef078867e73
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261221.14.48
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 606635
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261221.14.48_arm64.deb
+Size: 88520704
+SHA512: 9015d88778399777053ccb5d0641549b21c7b8c20bb6e0bc17b8faf3aca1c1759efbd483be4568272a1de1bbe06f6a5a0e04a4c4d8cede351a441196228bcab8
+SHA256: b0fc781a352ba8123737407cf1f2b00a651d695a1c30dcaa22ab6f88e71f5b84
+SHA1: 2cd55a3c0f27c8cfd48777d13d589da6f5211136
+MD5sum: 5ac1e81d1c1eed94599435e90d71ecf2
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261217.8.14
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603686
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261217.8.14_arm64.deb
+Size: 88115084
+SHA512: ad6002645a183982cf46fd66b8d1c2cf15702fcd95e146291b1ebb8e55366d2702bfe0fe7c1556cad77081668ebf67ba5cd13e86afe67f68d66ce6eb8eb98ac7
+SHA256: f4c8d2d8bbc2312059863353880c6f400a3f708bfe9caa134b80d9fd4e671c9d
+SHA1: d54d4d13b60404667c4b9cfeb235ff11c67d13cd
+MD5sum: 7ef1ce0dd66edbe37625e5f863e1be2c
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261217.7.34
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603686
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261217.7.34_arm64.deb
+Size: 88118428
+SHA512: 744e5517d17b8d96c46ab5c8ac02c4b4c5aeff7b462be87f9f98d713b36c7e73f847baeea4cc4f808dad25126a144ca23956b1863148c627681a6968cb18ba2e
+SHA256: f37300e15348972104145c600fab17eb88b6edd66fddbf76cc19a9551d37eb12
+SHA1: ec364fc547ba429c57e124e79a3addda3c25b11e
+MD5sum: 646ece995bcd3f696341feeba3178f5c
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261216.10.18
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603582
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261216.10.18_arm64.deb
+Size: 88087992
+SHA512: 2e9d9d53422f8d4fccee30ecd6f7bb77014fe005e8264984d2e2cfbbc3766f11d7b7ca71f6c31c7baa31a2e18454bd79fd40bd177564f83bd303eb75303798a2
+SHA256: 8d962109a12fdce084a3ea06bfd9569abc41e7a5cf6c7c0e6ec47bd36bcb3d32
+SHA1: 1b9a656e5d94336c1b278fe8e9dc281447f29145
+MD5sum: bbeb9e774b51c6565fb8a603b69fef2f
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261215.22.30
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603578
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261215.22.30_arm64.deb
+Size: 88096236
+SHA512: 2063502b075809384dd87e07f79b615fab7b7a3045f90c7f2ff638199a0fe2562470fe2960b051695ec352b133531f59b04b4bdb2468bbd68a50fac21c8d298e
+SHA256: 52aba8d5a45d4a89d49fc4af0d9ce4c6dcb3147512530bdbfa604fbc67073930
+SHA1: cfdc1b34087e3308d4847ec6a749f2207abad70f
+MD5sum: 86fccc0f3023032e5b7d8b0769f93297
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261214.23.30
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603564
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261214.23.30_arm64.deb
+Size: 88081280
+SHA512: feb761ff9a9a5ed220588c6f809dbc96b3f5f885a18f5eb2f5bf30895ea2a683e8929b3528a7e23f405ac50b78c2fec2e0ff75adfdde69ef384a8e7598e2cdfa
+SHA256: fe040d1823d3076c21d4f9b1fe8501fe1568f78ac3c247f98917b6946a40c8bc
+SHA1: 971ce26027e5172a8e091ed93a15874076c52231
+MD5sum: a2ea210b177efdd2788a1c6471d5d6e3
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261214.22.24
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603569
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261214.22.24_arm64.deb
+Size: 88078692
+SHA512: 8418942b9bd4fa461a08099ecf0f4500c6136a27b0642840279a30c1f8a9eee1215d21f6a78d571a90473d41bb4fe800483a0432bf5bd9f3a4407c33b0c5f2ed
+SHA256: ff092e90b2c0b98a7e428701c74aaf2a9a9a187a9779e6ab3546aaf752fc70e9
+SHA1: 1aefbc3c26ce5f89818e505fc3c0c076195859a3
+MD5sum: c3be476d969a268f7f55a8aef3f18a1e
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261214.11.9
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603543
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261214.11.9_arm64.deb
+Size: 88059036
+SHA512: fcb4a91e80b6ef3886d09eb795fd81769ff30b1a1eeafe04982036d2f836f2372ec9acd1604cec834e563b799d39ac0ca55475ddd74a9bbef84c83fa2bdfbf5d
+SHA256: 5aa1341a6bf046c56618aee8d64105e31905db17c5374826ed9fe84d58bb6522
+SHA1: 76570c494e8d68cece680a61483b05885f93326b
+MD5sum: 9864aeb418ae4c97e5baa08cadfe9647
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261214.7.47
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603497
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261214.7.47_arm64.deb
+Size: 88052408
+SHA512: b2352852b0641482f193ea62d31c13d58372f54e00b62d16eb3d4aea90f402fe8e03cdab258827a22e04801ff2af4fd91dface15e2e1f8854b80fc77c50f9300
+SHA256: e2a9cfdd86392cc4de4a7a3633d25fe13d063b3e61d2921fb07d354762f7eb32
+SHA1: bb2bc945505210a9e39d4ccd0652389775465cdd
+MD5sum: 6c8f577ce0a14571459599d60860d053
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261213.21.45
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603497
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261213.21.45_arm64.deb
+Size: 88058636
+SHA512: 874b44dd17522c2951eb82031112d601fc02940958d954d1119c69b3b859f88492268816925cdf204b68813d62126f372b9c2d7dc69f33e12f36b290a913f9dc
+SHA256: 11887ebc1d1fc770379eb5298267855c9e04dd075018cd9b710fa88668c8734c
+SHA1: d22971bb1c8193955f8ebe117f0d2a118b942f20
+MD5sum: e979f182c5469d43e5b49ea4138a55c8
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261213.20.54
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603488
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261213.20.54_arm64.deb
+Size: 88037076
+SHA512: a6cb8ba40641840dcc6d790bc83bf8a5cdf7ff4c910c5bade7f64a2a091facf21d32e8b6f3357d45afc0c1b1704bad724d687759232be263f4d84fd7ef0e6d52
+SHA256: 6ab96a3f726516fcd600c1c8548385ad5caf296bfbc33e3385fd48cbeb4c866c
+SHA1: 58b0713c1eb4fee58e42f34a215652b782ea934d
+MD5sum: 2c0771f5d5a0e665f645ee2208bcf702
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261213.15.33
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603488
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261213.15.33_arm64.deb
+Size: 88042124
+SHA512: d74ec5ccb7bc57863f42e8bbe7310a29304b9db7e920e1c15ee944526c6c3c0d16c648ff6ecf15c872353ce20c9b7d45585733b97b65028779f17277f236efb1
+SHA256: 36e73bef22fecd7da642fd758d42e858ed6ed9a24574203295ad5c273463e96b
+SHA1: d22fad4937da75cf420047039fd78c11969bbd17
+MD5sum: ba8085dc8d53fa6a554df92dde9a289b
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261213.11.22
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603488
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261213.11.22_arm64.deb
+Size: 88039492
+SHA512: 9eab235865137d4e4608edaf38a77a21703222302126e0dcd84f4841237fecd012b069b0d4a9152f73355cd5fd91759f6fa5535a096125f0d064267a1e668bed
+SHA256: 0373fc4bd146fee70e17e0cdc445c03fee5805060c53b59b480f3dfc7abfa2a6
+SHA1: e7dd6dc21352d3086d79b26c3cf99c819f50af4c
+MD5sum: ec58c64515be965b306d708164436ea6
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261213.8.55
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603488
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261213.8.55_arm64.deb
+Size: 88035280
+SHA512: adadecb76b977e8693bcf4c445cc8a6d4697e121b5c0c5bca141a48759d08f337507c95e8e29ea570b4f63c520185a119968143525c7bfc3039a0db4577da812
+SHA256: 34e1a59d9621e04e0c2ef0f0ed1af19f99cb0a0bd0a4ce2954cf9e7f8accba2d
+SHA1: 8d00664374075af8e6d1d0b161e43bf059bab3e3
+MD5sum: 519ce0ae22fa3b81b68c5d9eff056794
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261213.7.50
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603488
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261213.7.50_arm64.deb
+Size: 88036100
+SHA512: 2051cbd2fdf2d22fb0ae19b51a311f324822717b602b6db1255cb91b1c6e5e609586676302be679c935676bf7c8eb9a2285422fe57b5635ecf96a24fcd2ae57d
+SHA256: d979e9c6fa838701b5c5d0377d6331d675e174c9eab87e3121e7497daac7df48
+SHA1: c7efece44fab3c9f9a44a178729bd0773ebe7515
+MD5sum: 367b6c51ac8a4cb9521227dc6f8f4e33
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261213.7.46
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603487
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261213.7.46_arm64.deb
+Size: 88039592
+SHA512: 92e9cd5e1c2e23ac05c9c0c71e7d66e842069d46cc15c65ff4d0c78bdc721f70c4428f8775d7bf5510b302d1b15785966c2c8d9865d2e0f0de542f26ad60fda0
+SHA256: 2297dae23a670daca8a076414e1c76c81c53b1a1119feddc9540d29f00d15d68
+SHA1: aed8806afa1783bf302466b05c861eb1719cc696
+MD5sum: e38db39d17ccdeee1f71243d024775fa
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261212.23.39
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603489
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261212.23.39_arm64.deb
+Size: 88040636
+SHA512: dddca484aeee6aba7250f69a35fbfd42eb1813336e4ae8839bf09a3b52f2e5b0f3c489abdc1824f3d9c37814df6bf72ebf3210818222c00747234b5c0527e371
+SHA256: 5e6877e30f5a91901834920373ec4ca823e98621a3dde00a8e7597a143209f6f
+SHA1: 9ce7373d2aa8e016e3bb58bd970b7f97edf4d472
+MD5sum: 637fb79d65bc36d3e183a4b1e1d3a753
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261212.22.43
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603489
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261212.22.43_arm64.deb
+Size: 88038108
+SHA512: eb9c666823d8f881364f685e9c727b604b7b2dc9658c8e8b4922ea222842037086406401f9c4ae7c1e48d426124a56d20453563c67d5b6ff229c83c5a273b446
+SHA256: 4d52e14abe8e721c5fcd53066f5665d64cfed8a0ae281d87ada9b2e53e4052eb
+SHA1: bd04d21ffbb1c44752ddbb35a018c965d0602a2e
+MD5sum: 1ef20a44033765afd9f1688c39f90c5c
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261212.20.52
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603489
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261212.20.52_arm64.deb
+Size: 88044356
+SHA512: 9db950a0d14526f41136aa8b01cb5f5fbe8b41591267aec9044e1cb3529896f3d4b95af1d6c69df0b60676e98eb6bdaa0a30518f6e15122b6993a318f3a9326e
+SHA256: 15ff11b1ddc804ccc8327b8a18b6ccbccbd1ffaf3ea6b4d9bd977bbcb3a25153
+SHA1: c4eaf81ede6fa390453e93cc0f7ea6978facd787
+MD5sum: f0330d4a2cf7ef4c9ac0b9273d4bc087
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261212.18.54
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603489
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261212.18.54_arm64.deb
+Size: 88055812
+SHA512: f1fe247979f319a61dd476edd48fff849258d19c80507a58e6669fd157855d264637c4df35b2cbea256176913b44c9897eabc38458ebead180d48808b5bbbd02
+SHA256: 1f616acafb22020d4856d58348ba0e8aa3a300ed9216ab2576aedd2b8937bc95
+SHA1: 0f2647f21c834801b2eff36a8111132b8e24cc08
+MD5sum: bf962371eeab57194dd2ea8f623b9806
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261212.17.49
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603488
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261212.17.49_arm64.deb
+Size: 88039564
+SHA512: 6a3ca256eaf99649ae8eb49e52c51b49a362c7baa8cd15c71f22d441dcb1afac81805c3325896e375cd64a070c37d3fca6653da7902ea28b8f9c54816aa01862
+SHA256: 4e72188e49ddc559115bf6d147d273da53644a2c5a66bd84d55736e145c6a529
+SHA1: b84c42469e959ed2c4bf2468a628e47dfec2887b
+MD5sum: b1de34b2a8d42bd287509ac9c0b51e7d
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261212.17.9
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603488
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261212.17.9_arm64.deb
+Size: 88032568
+SHA512: b9773ae44bcc00bf5c141dfc0ac8c926e173d64ebb9fccbd5a67881da42cba59b84d54ee1d7c91bccef249275fee70c8faa947737c531ec64b02b13e25defa51
+SHA256: 1f5bf5bd79849d5a089b3a90c0ed0cf80625086f8f28a32a67fb8bfb54f1bb36
+SHA1: dce9db5640285857c9609016183f2ca1a1dc9828
+MD5sum: 1bc4f09195cc1e629a0e0d55bd3a170d
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261212.16.31
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603488
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261212.16.31_arm64.deb
+Size: 88041344
+SHA512: 307819d08a42f83ddcadb9965874365921771b52fd265789ae918213122b580d7434d0c8aec55d2c570a936baa49b7710016c107b31da2ace3f4004893e1d498
+SHA256: de86647323dc92b2ea6f5009aaa2963040c9addf89f605941f287a7e60e4b051
+SHA1: acbfe7b0217c90e18b4fac94816d52839be09a10
+MD5sum: 95c3c85bdd0c1a00319973f0fd2e933d
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261212.13.9
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603488
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261212.13.9_arm64.deb
+Size: 88041652
+SHA512: a802e27b2a643c9ecc7d6fc1a0442d928d664f9fbeb3aeebe8973711aa1bb5fc956965a546bfcfdfdb891a84bba27ba33a63fa5a1e2a62219895c53c6eb6bce0
+SHA256: 91b209a344c3139f0903b1e89a0ddea6452862884260a8b14658462eb1f9359a
+SHA1: 2c68d5f2a297152c7e0150af73a4498f4096a764
+MD5sum: 0a92c337c8bbc19fc9fe679efd3d7627
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261212.3.6
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603486
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261212.3.6_arm64.deb
+Size: 88047628
+SHA512: 880391aad803da3e5f3c043d354f701bb1df0f754049daea87d40375b8ef75ba8b3fadfa99c238036b10842fbabcb0a4c68f09a147055d86b36744796390adb7
+SHA256: 71fecd9c6fe7e994c6fd1fb9cceb4ba5a2bdf1b26741e3c902022b39f8dabce9
+SHA1: 0f62123f19edd4bc76641f917797d6fd6f239365
+MD5sum: b204c28e6eda13e6ea5bc49c741d7b0e
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261211.21.42
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603485
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261211.21.42_arm64.deb
+Size: 88044316
+SHA512: b442181070c1914c192313bd2f56806882eefcfabf72964091668a6235725a843a25498de2a6f8ed150387a8938e26cf195a59252ab1d94cd873e659439743ca
+SHA256: 391af8bfa7f1c364988a39493a0fb8b33956613791ee79cda1bd3c5a705a37cd
+SHA1: 27851a8421066d0eea57c9060a3f3ed305300733
+MD5sum: 1fc6b76318edf5a92229cf0989684731
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261211.17.38
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603483
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261211.17.38_arm64.deb
+Size: 88059588
+SHA512: fbb80222f2b9fa73e263c4c01ed632b1dcc7680b7d4592707e09ed301d9d1e865587950a2c21b9ec9e5d7b207c37fe60ec5854fd185b2960ffe7b59eb42c1859
+SHA256: 248a79a1cb32c5be109c766e4bac7e1a88ac7cea6a7ca1df5494eaa24f0722e1
+SHA1: 044e01673306801fcec03e5f29ad458a6f1ed19c
+MD5sum: 3d2fc171518f3de8716d85eb33ad5a6f
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261211.16.19
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603442
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261211.16.19_arm64.deb
+Size: 88048576
+SHA512: a09a7c9d9e71591e2ebbaf89df5cf6aca8d96ace16ec19648bd21ed03212546cf4895453db996bd440a6d55a75855aed61bb28c30b9fa3a52da69aca91925e51
+SHA256: 3a6e1065569dfe888574628056b8fbb015c0d5e0382ded0e247c704972723f77
+SHA1: 1c9f899d70a9b00b4b6a6d1a235b6ab5eecaa6bd
+MD5sum: 5f9af537063f285ab3f84263d61db855
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261210.1.48
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603443
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261210.1.48_arm64.deb
+Size: 88049416
+SHA512: 2b3b70285a0e43602109dedaa1b5b4534fb1658b7210a579c360ff4dd982e283ed8ef17aad0f74ce214926ebeb4137c5696e08d0483933c2dec089c784810349
+SHA256: 4a9d6b055e02306d21b97ab3212eea61fb227c6bf467e50f87b4af220f911f24
+SHA1: 9d39bc2de54e07ed17f72aebd73780ca7590c82e
+MD5sum: 733d2df91963a4d56b308251fd32ca9d
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261209.14.17
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603607
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261209.14.17_arm64.deb
+Size: 88048008
+SHA512: 2dc7d5bed8f004578300214ef2e9f493cfe1e386a4a3ec32805054be5db34bb37811f3dd0e51c105120f0233fb734783dc4b1e3e56ffe11472e2458777df17bf
+SHA256: 488032943d4ecefb6bb99a72d0540bbd8787ba01edf738c44b126d312467faae
+SHA1: 4d0b59df85719db404c09e5725354be338998c50
+MD5sum: 64f7bd3a04d90e37c6236eefe63a83c0
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261209.0.24
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603505
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261209.0.24_arm64.deb
+Size: 88040028
+SHA512: 15e2b6776da14e2eda0287654a07cd77da9b8e26532ce4c4efc547e27dfc7522c5421fc60d9506aed89d03c3cdd78b1f22f27b159710e50e808ed89b8ddb661f
+SHA256: 298c180cc2a86cc7f2e5d98eeca5063a7fcc557e424d59f334d90c8142523896
+SHA1: d45dd55e078a6a544cb1a9356138687b9b3aa6ea
+MD5sum: c3cfff5006bea4b2c5095c435544913e
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261207.22.54
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603500
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261207.22.54_arm64.deb
+Size: 88018804
+SHA512: ff91d419badc9cee9f5e89a6cea54f59f7f2419edcc4ecd97e90dfe440aca7f36adeba5e97475fa0eccc0c2148117520585a92f5cba6f8929abf86fe84fea8f0
+SHA256: 63e75a806143c0674fa2738ae5526c079a0a642d83dddeb464e04ee53d553a38
+SHA1: 73528f11709e429fe9e42a8e9c73da0555b8bdce
+MD5sum: de80bc42b6a783f15610b430585c689b
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261206.9.58
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603357
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261206.9.58_arm64.deb
+Size: 88020448
+SHA512: 6493483d4f29f9f8e0994a502c899988b80a9f189a0f76fad1e132eb42e5e147d58eec1645c6be37586962d3fa6b3d0089b86e7c99524e1ebbe6267cba3dffc3
+SHA256: 397bd691daba2df9dc19b39a9bb1134ca2b09ddf4d2987f82d0286439401e558
+SHA1: 3711b9ae57e685e814e84fd4186a94f02508e99d
+MD5sum: a57ad5788965ef249e6f76d755b9ef78
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261206.9.55
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603343
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261206.9.55_arm64.deb
+Size: 88022884
+SHA512: 1b434656f81f6314aa1dd43167c6fdf15e790749deb5c7828928d8816956906f675041f26d870825cce362121d1c5a6f61092be7cf1fbf778b95fc8493ab8da3
+SHA256: b56d515ae2b2e3ac7617056bed0c1b33cbd0b1bfcc4d2bab9da15e92370cd624
+SHA1: cf996cba39d16625d2cdacaaf0450dcc8132e318
+MD5sum: bf7c9d509d9c821fc982a39ed10b4a76
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261205.14.29
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603343
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261205.14.29_arm64.deb
+Size: 88025552
+SHA512: 0da0f1067c9c573996be7928ea6495c6770487181171862d123e74d393d35398e289795b74aa5431ba282666d7b1cad69c0eaed60d8435f5b89b541adc1d8079
+SHA256: a36f2224905d0a4994eeea716bbabd9738306715fc1e8473478fc71c3747bac1
+SHA1: d5f30a9e12adf2c7b38fffdce565d304ccc80e19
+MD5sum: 9abf50b9c800346ac5bb2af43b7edf55
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261205.10.14
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603345
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261205.10.14_arm64.deb
+Size: 87995164
+SHA512: 8dcd984080c81c288aa46998c33efd53b32db458a3f8442a01d89903dcfc69aa62254d089020dff7494406c04a3b597514ce46cd9f286b7eaec2970c9fd06d27
+SHA256: ee6bf5f03725ef27215c6b6a572c5901ee41c859e67e7ddd71d966d64fc03432
+SHA1: efa1e39bfbf6e7b08d2ac5cff7507388cbea6046
+MD5sum: e2bb02db4c84d8ca2a894b376668a98b
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261204.14.36
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603345
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261204.14.36_arm64.deb
+Size: 87999336
+SHA512: 90b0d29c16dc8fbcb1b0391a980baf3fd8c0f4892e70a664ce6ce942d5b724741ff4f8cf0e63a3ed0459dcd2fb042f060369326957915b092cc5bcc2f1ca8b9d
+SHA256: b80c151b1166d9039f7009bb3b61ccb253017a915c461adda5a3a176720b88d5
+SHA1: e777ad66801b0865c5642081007182db32ad838d
+MD5sum: 66a31cf512c2bfea1d52c40fd784ac2c
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261204.9.28
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603324
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261204.9.28_arm64.deb
+Size: 88003368
+SHA512: 15003d0999f2b2d1ee5aea1f54a97bccd9706e03a23d045dfcd58759c8196b0622928b28a3c8ed6264149398dda225303197b062189474ab7e34fa5dd127ae72
+SHA256: d3fb6984db3383db22d202a19ea400be9ebf12f7841e7422aba054f7ef08b984
+SHA1: 7ae8b1bf97c8a956d2fd1774f8ff66f59deacfeb
+MD5sum: 0b99838be95896a117317086361a6f46
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261204.6.16
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603101
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261204.6.16_arm64.deb
+Size: 87989856
+SHA512: 85d916fa273410843122d9e50d5c7771a0bc6c895de2b6b70d11f55760ef9f1161194d847c06e87ee6edfb9995834707e29de0bcf16f158b43dabcff0aff7f41
+SHA256: b194200852bee89674735891f1d843ea805198a8b44123ff72dda83c00e19838
+SHA1: 45e8cf1e54018535a19ad3683428b538943f7a8e
+MD5sum: ae88102d0e9dca15c6ccda782f375be8
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261204.2.52
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603085
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261204.2.52_arm64.deb
+Size: 87978964
+SHA512: 1da18530329c5bed5464a4693f18aeb7f59ef4d6c2b47d500f00bd57f5cad56ac85980cb31985f634dc4b3be4b2545761f506a473f1ddc4e4260f30079a582e5
+SHA256: ae10f1832b1a32fc042e359feaa2eb59e7e8eb913f1b02bfa6907223dc61c57c
+SHA1: 5f1d2beed2593ab395e0b5f314082732b70b5569
+MD5sum: 57dac8870ab251b9a6785e93962ec69c
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261203.23.29
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603084
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261203.23.29_arm64.deb
+Size: 87986452
+SHA512: 529b91864c1560e1d67d1e662807d5a9ed559b3d91e50efbc110ac2f8ab2d07d3eaaa8567c9617ec9828150e9ca044567bc9598645b0941b3289f3057bfaf7ad
+SHA256: 81b97a2bbd87defd86646c8b6f2eacf528c14a878a780147aff1312f50bf84fd
+SHA1: 4b19396cd18327c313c4bed7319de7358aba2e86
+MD5sum: e51c1c1459990eaae86580fd7555d9b1
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.32.0.20261203.14.35
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 603020
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.32.0.20261203.14.35_arm64.deb
+Size: 87977432
+SHA512: c975cd88721c2b366aa5915456c2dbe2ce7076472dce51701a05cf5e5a42103524612024b78caba65f2902ac440b835a1290d7765a527fb8350cf06b1966e04a
+SHA256: aa7680a795b5886fa3be37e1801fd18d3a749a735d5e802ed8a1197dac5c942e
+SHA1: d146758f8d72b9d84f9e86a1096532fe9218cc0d
+MD5sum: d294a7d2a9850fe7d4435d75934cadf8
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.31.0.20261203.0.34
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 602986
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.31.0.20261203.0.34_arm64.deb
+Size: 87971588
+SHA512: 8da803838a319d1af6540c32095d7d72e7378d9c11eae498a2f5d7f793580e33f8adc5d75071f4dc4928b519f603c2ee3623af98cc15d75b80d7e3c90d2ae0d1
+SHA256: cfbc9be154656df2f17229735b47b0c2824bde8ce9322fef599ffe20bc6eb21b
+SHA1: 8fa83637299970936e5a51b2ed149e274854be40
+MD5sum: 9475cd4467aa46fe3d9e1a1a4f3806cf
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.31.0.20261202.14.51
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 602993
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.31.0.20261202.14.51_arm64.deb
+Size: 87983800
+SHA512: da15c4803642d83fd2e39dd1dc5d431bf9a740a17775bd679fcb3fe8b268c803b22565c8c2f1b7aaa1071ba43e8ed02e3a8b9b502d43f1531b8d9a5cb38a3f5e
+SHA256: 9295aeaf66689bd97d2e593feba202a49c7daaca9d28d4a523e878ef8e2ae350
+SHA1: e1feb3e6e04223362bb165f4bb49f1ca8ff99ec7
+MD5sum: 51b89b554afad850005236118db2ff2c
+Description: Acton Programming Language
+ An awesome programming language.
+
+Package: acton
+Version: 0.31.0.20261201.15.21
+Architecture: arm64
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Installed-Size: 602350
+Depends: libc6 (>= 2.28), ca-certificates
+Homepage: https://acton.now/
+Priority: optional
+Section: devel
+Filename: pool/main/a/acton/acton_0.31.0.20261201.15.21_arm64.deb
+Size: 87904352
+SHA512: 9f9cdcea1ac1106ac3fef7393377f325674ddd4fa80f7e715c45295864bd4d49bdeeb5a9d3d494f5f262d988d57aa8a632f330b70cd8fae74eb31da1d48da2f1
+SHA256: 125223eaea3fe580ddbcd9a090ebe627d9fbab826cf7b9878e9304efb8f4a733
+SHA1: b2e48c6d2616b1e844b7c547e013bdd49bc9a877
+MD5sum: 512700affbcf088f592161be05460720
+Description: Acton Programming Language
+ An awesome programming language.
+
