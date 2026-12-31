@@ -1,0 +1,26 @@
+Format: 1.8
+Date: Thu, 31 Dec 2026 20:14:16 +0000
+Source: acton
+Binary: acton
+Built-For-Profiles: noudeb
+Architecture: arm64
+Version: 0.33.0.20261231.20.7
+Distribution: tip
+Urgency: medium
+Maintainer: Kristian Larsson <kristian@spritelink.net>
+Changed-By: Kristian Larsson <kristian@spritelink.net>
+Description:
+ acton      - Acton Programming Language
+Changes:
+ acton (0.33.0.20261231.20.7) tip; urgency=medium
+ .
+   * See CHANGELOG.md
+Checksums-Sha1:
+ e13119cf71c8a5d963772e7e4d2ec1176db32ebf 7534 acton_0.33.0.20261231.20.7_arm64.buildinfo
+ f831384e485914ef1636230cf73a0a5046cdd414 88015300 acton_0.33.0.20261231.20.7_arm64.deb
+Checksums-Sha256:
+ 2150026a2bbb5e502d9eb1c251e0f5e7e87604f345691d161aacb947d1394da4 7534 acton_0.33.0.20261231.20.7_arm64.buildinfo
+ 6069414be31a9e4edc5b347b1d338dc4a2c7b3798c019568aa9955e1793d271c 88015300 acton_0.33.0.20261231.20.7_arm64.deb
+Files:
+ 6f588613fa2442280aefa0113225440c 7534 devel optional acton_0.33.0.20261231.20.7_arm64.buildinfo
+ fe5bb7872c6dfb7433461c49e0f657e5 88015300 devel optional acton_0.33.0.20261231.20.7_arm64.deb
